@@ -15,12 +15,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex&amp;family=Open+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/dreystar.css?v=22">
+<link rel="stylesheet" href="/dreystar.css?v=23">
 </head>
 <body>
 
 <header class="topbar gutter">
-  <a class="brand" href="/"><span class="brand__name disp">Drey Star</span></a>
+  <button class="brand brand-btn" type="button" id="sideBtn" aria-expanded="false" aria-controls="side"><span class="brand__name disp">Drey Star</span></button>
   <div class="topbar__actions">
     <a class="book-btn" id="bookBtn" href="#" target="_blank" rel="noopener">Book</a>
     <button class="icon-btn menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
@@ -30,6 +30,21 @@
 </header>
 
 <div class="menu-scrim" id="menuScrim" aria-hidden="true"></div>
+<div class="side" id="side" role="dialog" aria-modal="true" aria-label="About Drey Star">
+  <div class="menu__bar side__bar">
+    <span class="brand"><span class="brand__name disp">Drey Star</span></span>
+    <button class="icon-btn side-close" type="button" id="sideClose" aria-label="Close">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+  </div>
+  <div class="side__body">
+    <img class="side__img" src="/img/cover.webp" alt="Drey Star" width="480" height="480" loading="lazy">
+    <p class="side__tag">Afrosoul · Afro-fusion</p>
+    <p class="side__txt">Nigerian singer-songwriter. Subscribe to be first to hear new music and visuals.</p>
+    <a class="side__cta" href="https://www.youtube.com/@drey_star?sub_confirmation=1" target="_blank" rel="noopener"><svg width="24" height="17" viewBox="0 0 24 17" aria-hidden="true"><rect width="24" height="17" rx="4.5" fill="#ff0033"/><path d="M9.6 4.8v7.4l6.2-3.7z" fill="#fff"/></svg>Subscribe</a>
+    <a class="side__alt" href="https://open.spotify.com/artist/20yLPJPkWcVPbLvskVB6U0" target="_blank" rel="noopener">Follow on Spotify</a>
+  </div>
+</div>
 <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu">
   <div class="menu__bar gutter">
     <a class="brand" href="/"><span class="brand__name disp">Drey Star</span></a>
@@ -72,6 +87,6 @@
   </footer>
 </main>
 
-<script src="/dreystar.js?v=6"></script>
+<script src="/dreystar.js?v=7"></script>
 </body>
 </html>
